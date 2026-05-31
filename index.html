@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anirban Ghar | Portfolio</title>
+  <meta name="description" content="Portfolio website of Anirban Ghar, a first-year college student learning HTML and CSS with a goal to become a software developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="Anirban Ghar home">
+        <span>AG</span>
+        <strong>Anirban Ghar</strong>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" data-nav-links>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Portfolio introduction">
+      <img class="hero-photo" src="assets/anirban-profile.png" alt="Portrait of Anirban Ghar">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">First-year college student</p>
+        <h1>Hi, I am Anirban Ghar.</h1>
+        <p class="hero-text">I am learning the foundations of web development with HTML and CSS, and I am working toward becoming a professional software developer.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact">
+            <i data-lucide="send"></i>
+            Contact Me
+          </a>
+          <a class="btn secondary" href="#skills">
+            <i data-lucide="code-2"></i>
+            View Skills
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band" aria-label="Quick profile">
+      <div class="container stats-grid">
+        <div class="stat">
+          <span>01</span>
+          <strong>College Year</strong>
+          <p>First-year student building a strong technical base.</p>
+        </div>
+        <div class="stat">
+          <span>02</span>
+          <strong>Current Focus</strong>
+          <p>HTML, CSS, responsive design, and clean page structure.</p>
+        </div>
+        <div class="stat">
+          <span>03</span>
+          <strong>Career Goal</strong>
+          <p>To grow into a skilled software developer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Building my path into software development.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I am Anirban Ghar, a first-year college student who enjoys learning how websites are structured, styled, and improved for real users. My current focus is HTML and CSS, and I am practicing step by step so I can move into deeper areas of programming and software development.</p>
+          <p>I believe consistency, curiosity, and practical projects are the best way to improve. This portfolio is one of my first steps toward presenting my skills professionally.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Current learning stack</h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i data-lucide="file-code-2"></i></div>
+            <h3>HTML</h3>
+            <p>Writing semantic page structure and organizing content clearly.</p>
+            <div class="progress" aria-label="HTML progress"><span style="--progress: 78%"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i data-lucide="palette"></i></div>
+            <h3>CSS</h3>
+            <p>Styling layouts, colors, spacing, and responsive interfaces.</p>
+            <div class="progress" aria-label="CSS progress"><span style="--progress: 68%"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i data-lucide="layout-dashboard"></i></div>
+            <h3>Responsive Design</h3>
+            <p>Making websites work well on mobile, tablet, and desktop screens.</p>
+            <div class="progress" aria-label="Responsive design progress"><span style="--progress: 58%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="goals">
+      <div class="container goals-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Goals</p>
+          <h2>What I am working toward next</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Strengthen fundamentals</h3>
+              <p>Keep practicing HTML and CSS through small, polished web pages.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Learn JavaScript</h3>
+              <p>Add interaction, logic, and dynamic behavior to websites.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Build real projects</h3>
+              <p>Create useful portfolio projects that show problem solving and clean design.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us connect.</h2>
+          <p class="contact-note">I am open to learning opportunities, project ideas, and guidance from people in the software field.</p>
+        </div>
+
+        <div class="contact-list reveal">
+          <a class="contact-item" href="mailto:anirbanghar2014@gmail.com">
+            <i data-lucide="mail"></i>
+            <span>
+              <small>Email</small>
+              anirbanghar2014@gmail.com
+            </span>
+          </a>
+          <a class="contact-item" href="tel:+91861*****49">
+            <i data-lucide="phone"></i>
+            <span>
+              <small>Phone</small>
+              861*****49
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed and built for Anirban Ghar.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/lucide@latest" onload="window.lucide && window.lucide.createIcons()"></script>
+</body>
+</html>
